@@ -7,15 +7,12 @@ The dashboard helps students quickly understand their learning progress, identif
 ## ✨ Features
 
 - Student and subject overview
-- Exam countdown
 - Overall learning progress
 - Topics attempted and not started
 - Topics needing attention
 - Topic mastery categorization
 - Progress indicators for individual topics
-- Relative study dates
 - Responsive layout for desktop and mobile
-- Mobile sticky context header
 - Clean and accessible UI
 
 ## 🛠️ Tech Stack
@@ -64,5 +61,4 @@ This creates a clearer learning hierarchy and helps answer the question "What sh
 AI Tools usage
 AI: Used ChatGPT for brainstorming, requirements, and UI/UX ideas, and Claude for exploring an efficient app structure.
 I also combined these suggestions with my own design decisions.
-One AI suggestion was to add a separate recommendation component.
-I decided against it because it added complexity without improving the core student-progress experience.ly.
+While using AI to generate parts of the implementation, it suggested code that didn't fit my existing component structure. I caught the mismatch during implementation and adapted the code instead of using it directly
