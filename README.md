@@ -46,3 +46,20 @@ student-progress-dashboard/
 ├── package.json
 ├── tsconfig.json
 └── README.md
+
+
+Design Decisions
+1. Prioritized an at-a-glance progress overview
+
+I placed the Overview section before the topic list, showing overall progress, topics started, topics needing focus, and topics not yet started.
+
+The goal was to let a student understand their current position quickly without having to scan every topic. I also used the average mastery of studied topics only, so topics that haven't been attempted don't artificially reduce the student's progress.
+
+2. Grouped topics by learning state
+
+Instead of displaying all topics as identical rows, I grouped them into Needs Attention, Not Started, Developing, and Strong sections.
+
+This creates a clearer learning hierarchy and helps answer the question "What should I work on next?" immediately. I also intentionally avoided adding unnecessary charts, recommendations, or extra navigation because this is a focused progress screen and I wanted to keep the interface simple and actionable.
+
+AI Tools usage
+I used **ChatGPT** for brainstorming, understanding the requirements, and exploring UI/UX ideas. I used **Claude** to understand an efficient approach to structuring and building the application. I combined the AI suggestions with my own ideas and design decisions, and reviewed the output rather than relying on it blindly.
