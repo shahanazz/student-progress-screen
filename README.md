@@ -62,4 +62,7 @@ Instead of displaying all topics as identical rows, I grouped them into Needs At
 This creates a clearer learning hierarchy and helps answer the question "What should I work on next?" immediately. I also intentionally avoided adding unnecessary charts, recommendations, or extra navigation because this is a focused progress screen and I wanted to keep the interface simple and actionable.
 
 AI Tools usage
-I used **ChatGPT** for brainstorming, understanding the requirements, and exploring UI/UX ideas. I used **Claude** to understand an efficient approach to structuring and building the application. I combined the AI suggestions with my own ideas and design decisions, and reviewed the output rather than relying on it blindly.
+AI: Used ChatGPT for brainstorming, requirements, and UI/UX ideas, and Claude for exploring an efficient app structure.
+I also combined these suggestions with my own design decisions.
+One AI suggestion was to add a separate recommendation component.
+I decided against it because it added complexity without improving the core student-progress experience.ly.
